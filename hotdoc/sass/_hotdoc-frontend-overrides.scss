@@ -1,0 +1,15 @@
+// Bootswatch component styles, selected from $theme which is set by the
+// vendored Bootswatch variables of each theme (see build-aux/update-bootswatch.py).
+
+// Do not load web fonts from Google Fonts; set $web-font-path in the theme
+// variables to opt back in
+$web-font-path: false !default;
+
+@import "vendor/bootswatch/slate/hotdoc-rules";
+@import "vendor/bootswatch/lumen/hotdoc-rules";
+
+@if $theme == "slate" {
+  @include hotdoc-bootswatch-slate-rules;
+} @else if $theme == "lumen" {
+  @include hotdoc-bootswatch-lumen-rules;
+}

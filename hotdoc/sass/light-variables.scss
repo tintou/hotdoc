@@ -1,0 +1,7 @@
+// Light theme: Bootswatch Lumen (see build-aux/update-bootswatch.py)
+@import "vendor/bootswatch/lumen/variables";
+
+// Hotdoc search match-type colors (more readable on light backgrounds)
+$search-match-type-symbol: darkorange;
+$search-match-type-heading: green;
+$search-match-type-text: darkblue;
